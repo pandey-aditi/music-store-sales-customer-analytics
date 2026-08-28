@@ -4,10 +4,7 @@ A SQL-driven business analytics project using PostgreSQL to explore music-store
 sales, customer purchasing behaviour, artist performance, genre preferences,
 and geographic trends.
 
-> **Source & ownership note:** This repository is a reworked presentation of the
-> supplied public project. Original-source information is retained in
-> `SOURCE_ATTRIBUTION.md`. Do not claim source work as entirely self-created;
-> document any genuine additions in `CONTRIBUTIONS.md`.
+
 
 ## Project Objective
 
@@ -138,29 +135,3 @@ Customer spending is aggregated by country and customer and ranked using
 6. Execute queries individually or by analysis section.
 7. Review the result sets and convert useful findings into business insights.
 
-## Interview Preparation
-
-Before putting this project on a CV, be able to explain:
-
-1. Why each table is joined.
-2. The difference between `WHERE` and `HAVING`.
-3. Why `GROUP BY` is required for the aggregate queries.
-4. When a subquery is useful.
-5. Why a CTE improves readability.
-6. How `ROW_NUMBER()` ranks records within each country.
-7. How revenue is calculated from invoice/invoice-line data.
-8. What business decision each query could support.
-9. Limitations of the dataset and analysis.
-10. Any changes you personally made to this project.
-
-## Suggested CV Positioning
-
-**Music Store Sales & Customer Analysis | PostgreSQL, SQL**
-
-Focus the resume bullets on the SQL techniques and business questions actually
-completed. Avoid claiming dashboarding, Python, machine learning, or other tools
-unless they were genuinely used.
-
-## Attribution
-
-See `SOURCE_ATTRIBUTION.md` for the source project information and reuse note.
